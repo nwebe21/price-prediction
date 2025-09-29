@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 11, "column": 0}, "map": {"version":3,"sources":["file:///Users/junanine/price-prediction/app/page.tsx"],"sourcesContent":["import Image from 'next/image'\n \nexport default function Page() {\n  return <Image src=\"/profile.png\" alt=\"Profile\" width={100} height={100} />\n}"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBAAO,8OAAC,wIAAK;QAAC,KAAI;QAAe,KAAI;QAAU,OAAO;QAAK,QAAQ;;;;;;AACrE","debugId":null}}]
+}
